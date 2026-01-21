@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    
+
+   <div class="home-page ">
+
+        <nav class="navbar-home"> 
+        <ul class="nav-home-list"> 
+            <li class="nav-home-list-login"><a style="cursor:pointer" href="login.html"> Login </a></li>
+            <li class="nav-home-list-login"><a style="cursor:pointer">Navigation On Site </a></li>
+        </ul>
+
+    </nav>
+
+    <div class="heading-content">
+
+        <button class="reveal-button">Dodaj turu</button>
+        <button class="reveal-button1">Filters</button>
+        <p class="counter-opis">Broj tura koje ste dodali: </p>
+        <p class="ture-counter">0</p>
+        <h1 class="heading-home">Welcome <span class="ime-home"></span></h1>
+
+
+        <div class="filters hidden">
+
+            <h1 id="naslov-dodaj-turu">Filteri: </h1>
+            
+            <div class="container-filter-ime">
+
+            
+            <p id="ime-ture-p">Filtriraj po imenu: </p> 
+            <input type="text" placeholder="npr. Wood Transport" class="ime-ture-filter">
+
+            </div>
+
+            <p id="udaljenost-ture-p">Filtriraj po udaljenosti ture: </p>
+
+            <div class="container-filter-udaljenost">
+            
+            <input type="text" placeholder="npr. OD 100km" class="udaljenost-ture-filter1">
+            <p> - </p>
+            <input type="text" placeholder="npr. DO 1000km" class="udaljenost-ture-filter2">
+
+            </div>
+            
+            <p id="cijena-ture-p">Filtriraj po cijeni ture: </p>
+
+            <div class="container-filter-cijena">
+
+            
+            <input type="text" placeholder="npr. OD 3800KM" class="cijena-ture-filter1">
+            <p> - </p>
+            <input type="text" placeholder="npr. DO 5800KM" class="cijena-ture-filter2">
+
+            </div>
+
+            <button class="filter-submit">Submit</button>
+
+    </div>
+
+
+    
+    </div>
+    
+    
+  
+    </div>
+
+    <div class="add-toure hidden">
+
+        <h1 id="naslov-dodaj-turu">Dodaj svoju turu</h1>
+        <p id="ime-ture-p">Ime ture: </p> 
+        <input type="text" placeholder="npr. Wood Transport" id="ime-ture-input">
+        <p id="udaljenost-ture-p">Udaljenost ture: </p>
+        <input type="text" placeholder="npr. 1000km" id="udaljenost-ture-input">
+        <p id="cijena-ture-p">Cijena ture: </p>
+        <input type="text" placeholder="npr. 3800KM" id="cijena-ture-input">
+
+        <button id="add-toure-submit">Submit</button>
+
+    </div>
+
+    <div class="grid-container">
+        <!--
+            <div class="item"> 
+
+
+            <div class="item-image">
+                <img src="images/image.jpg">
+            </div>
+
+            <div class="tekst-item">
+                
+                
+            </div>
+
+        -->
+        </div>
+    </div>
+
+</body>
+
+</html>

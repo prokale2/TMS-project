@@ -1,0 +1,543 @@
+html, body{
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-top: 50px;
+    
+}
+
+body {
+    /* Umjesto height: 100vh; koristi: */
+    min-height: 100vh; 
+    
+    /* Ovo osigurava da pozadina raste zajedno sa sadržajem */
+    height: auto; 
+    
+    /* Ako imaš overflow: hidden; OBAVEZNO ga obriši */
+    overflow-y: auto;
+    background: linear-gradient(135deg, #1a1c20 0%, #2c3e50 50%, #bdc3c7 100%);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+
+   
+}
+
+.body-login{
+    background-image: url(images/slika2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    overflow: hidden;
+    padding-top: 0;
+    font-size: 16px;
+
+}
+
+a,
+a:visited,
+a:hover,
+a:active,
+a:focus {
+  color: white;        /* ili #1c1f26 ili šta već koristiš */
+  text-decoration: none;
+}
+
+.login-screen {
+    display: 'none' ;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+    right: 100px;
+    bottom:500px;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:50px;
+    
+}
+.inputls{
+    font-size: 1.5rem;
+    width: 250px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding:0 20px;
+    color:white;
+}
+.heading-ls {
+    font-size: 3rem;
+    font-family: "Montserrat";
+    font-weight: bold;
+    position: relative;
+    top: 3rem;
+    padding: 50px;
+    color: white;
+
+}
+.paragraph-ls {
+    font-family: "Montserrat";
+    margin-top: -50px;
+    font-size: 2rem;
+    font-weight: 400;
+    color: white;
+
+}
+.login-screen-heading{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+
+.login-button {
+    width: 15rem;
+    font-family: "Montserrat";
+    font-size: 40px;
+    background-color: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    border-radius: 15px;
+}
+.login-button:hover {
+    opacity: 0.6;
+}
+.login-button:active {
+    opacity: 0.5;
+}
+.home-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position:relative;
+    flex-direction: column;
+    top: -5vh;
+    
+}
+.heading-home {
+
+    font-size: 72px;
+    font-weight: 600;
+    font-family: 'Montserrat';
+    color: white;
+    
+
+}
+.navbar-home{ 
+    font-family: 'Montserrat';
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    position: fixed;
+    top: 0 ;
+    left: 0;
+    height: 80px;
+    background: #1c1f26;
+    width: 100%;
+    position: fixed;
+    z-index: 1000;
+}
+
+
+.nav-home-list{
+    
+    display: flex;
+    list-style: none;
+    padding-top: 25px;
+    padding-left: 20px;
+    font-size: 20px; 
+    margin: 0 ;
+    gap: 20px ;
+    color: white;
+
+}
+
+.nav-home-list li{
+    position: relative;
+    cursor: pointer;
+}
+
+
+
+.nav-home-list-login::after{
+    content: '';
+    position: absolute;
+    width: 0px;
+    height: 2px;
+    left: 0;
+    bottom: -6px;
+    background-color: white;
+    transition: width 0.5s ease;
+}
+
+.nav-home-list-login:hover::after{
+    width: 100%;
+}
+
+.add-toure{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    font-family: 'Montserrat';
+    font-weight: 300;
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    top: -50px;
+    box-shadow: 0 10px 10px rgba(15, 15, 20, 0.7);
+    padding-bottom: 60px;
+    background-color: #1c1f26;
+    color: white;
+
+}
+
+#naslov-dodaj-turu{
+    font-weight: 600;
+}
+
+.add-toure input{
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #1c1f26;
+    font-size: 1.2rem;
+    color: white;
+}
+
+.add-toure p{
+    font-weight: 400;
+}
+
+.add-toure button{
+    background-color: #1c1f26;
+    color: white;
+    top: 90%;
+    width: 40%;
+    border: #ccc 1px solid ;
+    border-radius: 5px;
+    padding: 7px;
+    box-shadow: 0 4px 10px rgba(28, 31, 38, 0.4);
+    cursor: pointer;
+    position: absolute;
+    
+
+}
+
+.heading-content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    width: 100%;
+    position: relative;
+}
+
+.hidden{
+    display: none;
+}
+
+.reveal-button{
+   position: absolute;
+   left: 20px;
+   font-family: 'Montserrat';
+   font-size: 2rem; 
+   border: none;
+   border-radius: 12px;
+   box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+   background: #1c1f26;
+   color: white;
+   padding: 12px;
+   cursor: pointer;
+}
+
+/* Kada je ekran manji od 850px */
+@media (max-width: 850px) {
+    .heading-content {
+        display: flex;
+        flex-direction: column; /* Prebacuje u vertikalni raspored */
+        gap: 20px;              /* Razmak između naslova i dugmeta */
+        margin-top: 100px;      /* Spuštamo od vrha zbog navbara */
+        padding: 0 20px;
+    }
+
+    .heading-home {
+        font-size: 42px;        /* Smanjujemo "Welcome" da stane u jedan red */
+        text-align: center;
+        order: 1;               /* Welcome ide prvi na mobitelu */
+    }
+
+    .reveal-button {
+        position: static;       /* Isključuje position: absolute ako ga koristiš */
+        width: 100%;            /* Dugme je lakše kliknuti ako je šire na mobitelu */
+        max-width: 250px;       /* Ali ne dozvoljavamo da bude preogromno */
+        font-size: 1.2rem;
+        order: 2;               /* Dugme ide ispod naslova */
+        margin: 0 auto;         /* Centrira dugme horizontalno */
+    }
+}
+
+
+
+.grid-container{
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    box-sizing: border-box;
+    
+}
+
+.item{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    background-color: #1c1f26;
+    color: white;
+    min-height: auto;
+    font-size: 32px;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+    overflow: hidden;
+    min-height: 450px;
+
+}
+
+img{
+    border-radius: 10px;
+    max-width: 100%; /* Slika nikada neće biti šira od kartice */
+    height: auto;    /* Zadržava proporcije */
+    display: block;  /* Uklanja prazan prostor ispod slike */
+    object-fit: cover; /* Ako želiš da sve slike budu iste visine bez rastezanja */
+}
+
+
+.item-image{
+    width: 90%;
+    height: 180px;
+    margin: 15px auto 0;
+    overflow: hidden;
+    background-color: #1c1f26;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    border: white 1px solid;
+
+}
+
+.item-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.item:hover {
+    background-color: #2980b9;
+    transform: translateY(-5px);
+}
+
+.tekst-item{
+    margin-top: 20px;
+    font-size: 22px;
+    font-family: 'Montserrat';
+    color: white;
+    padding: 20px;
+    gap: 10px;
+}
+
+.upload-button-slika{
+    background-color: #1c1f26;
+    color: white;
+    width: 40%;
+    border: #ccc 1px solid ;
+    border-radius: 5px;
+    padding: 7px;
+    box-shadow: 0 4px 10px rgba(28, 31, 38, 0.4);
+    cursor: pointer;
+    z-index: 1000;
+    position: relative;
+    margin: 0 auto;
+}
+
+.delete-button{
+    background-color: #1c1f26;
+    color: white;
+    width: 40%;
+    border: #ccc 1px solid ;
+    border-radius: 5px;
+    padding: 7px;
+    box-shadow: 0 4px 10px rgba(28, 31, 38, 0.4);
+    cursor: pointer;
+    z-index: 1000;
+    margin: 0 auto;
+}
+
+.ture-counter{
+    position: absolute;
+    width: 50px;
+    height: 20px;
+    bottom: 1%;
+    left: 220px;
+    text-align: center;
+    border: 1px solid white;
+    border-radius: 10px;
+    box-shadow: 0px 7px 10px rgba(0, 0, 0, 0.5);
+    background-color: #1c1f26;
+    color: white;
+}
+
+.counter-opis{
+    position: absolute;
+    font-family: 'Montserrat';
+    display: flex;
+    width: auto;
+    height: 10%;
+    bottom:  2%;
+    left: 1%;
+    text-align: center;
+    box-shadow: 0px 7px 10px rgba(0, 0, 0, 0.5);
+    color: white;
+}
+
+.filters{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    font-family: 'Montserrat';
+    font-weight: 400;
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 20px;
+    position: absolute;
+    overflow: hidden;
+    top: 100px;
+    right: 150px;
+    box-shadow: 0 10px 10px rgba(15, 15, 20, 0.7);
+    padding-bottom: 70px;
+    background-color: #1c1f26;
+    color: white;
+    gap: 10px;
+}
+
+.filters input{
+    border: 1px solid #ccc;
+}
+
+.filters button{
+    position: absolute;
+    bottom: 10px;
+    background-color: #1c1f26;
+    color: white;
+    width: 40%;
+    border: #ccc 1px solid ;
+    border-radius: 5px;
+    padding: 7px;
+    box-shadow: 0 4px 10px rgba(28, 31, 38, 0.4);
+    cursor: pointer;
+    z-index: 1000;
+    margin: 0 auto;
+}
+
+.container-filter-cijena{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container-filter-cijena input{
+    width: 50%;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container-filter-cijena p{
+    display: flex;
+    position: relative;
+    top: -14px;
+}
+
+.container-filter-udaljenost{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container-filter-udaljenost input{
+    width: 50%;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.container-filter-udaljenost p{
+    display: flex;
+    position: relative;
+    top: -14px;
+}
+
+.container-filter-ime{
+    width: 100%;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.filters > p {
+    margin: 14px 0 6px;
+}
+
+/* Minus između inputa */
+.container-filter-udaljenost p,
+.container-filter-cijena p {
+    margin: 0;
+    position: relative;
+    top: 0px;
+}
+
+.hidden{
+  display: none !important;
+}
+
+.reveal-button1{
+    position: absolute;
+   left: 240px;
+   font-family: 'Montserrat';
+   font-size: 2rem; 
+   border: none;
+   border-radius: 12px;
+   box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.5);
+   background: #1c1f26;
+   color: white;
+   padding: 12px;
+   cursor: pointer;
+}
+
+.filters input{
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #1c1f26;
+    font-size: 1rem;
+    color: white;
+}
